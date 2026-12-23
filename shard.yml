@@ -1,0 +1,10 @@
+name: ara3963
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Side Hustle Diary — financial diary of side income with timeline, milestones and monthly retrospective (ARA 3963, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3963:
+    main: src/main.cr
